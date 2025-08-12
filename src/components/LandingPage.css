@@ -1,0 +1,308 @@
+/* Landing Page Styles - Separate from App Design System */
+.landing-page {
+  /* CSS Variables for the landing page design system */
+  --background: 222.2 84% 4.9%;
+  --foreground: 210 40% 98%;
+  --card: 222.2 84% 6.4%;
+  --card-foreground: 210 40% 98%;
+  --popover: 222.2 84% 6.4%;
+  --popover-foreground: 210 40% 98%;
+  --primary: 210 40% 98%;
+  --primary-foreground: 222.2 47.4% 11.2%;
+  --secondary: 217.2 32.6% 17.5%;
+  --secondary-foreground: 210 40% 98%;
+  --muted: 217.2 32.6% 17.5%;
+  --muted-foreground: 215 20.2% 65.1%;
+  --accent: 217.2 32.6% 17.5%;
+  --accent-foreground: 210 40% 98%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 217.2 32.6% 17.5%;
+  --input: 217.2 32.6% 17.5%;
+  --ring: 212.7 26.8% 83.9%;
+  --radius: 0.75rem;
+
+  /* Brand gradient tokens */
+  --accent-start: 268 92% 60%; /* purple */
+  --accent-end: 190 95% 60%;   /* cyan */
+
+  /* Typography */
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  
+  /* Reset positioning */
+  position: relative;
+  
+  /* Full viewport height */
+  min-height: 100vh;
+  
+  /* Dark theme background */
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  
+  /* Ensure smooth scrolling */
+  scroll-behavior: smooth;
+}
+
+.landing-page .font-display {
+  font-family: 'Space Grotesk', 'Inter', ui-sans-serif, sans-serif;
+  font-weight: 700;
+}
+
+/* Container utility */
+.landing-page .container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .landing-page .container {
+    max-width: 640px;
+  }
+}
+
+@media (min-width: 768px) {
+  .landing-page .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .landing-page .container {
+    max-width: 1024px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .landing-page .container {
+    max-width: 1280px;
+  }
+}
+
+@media (min-width: 1536px) {
+  .landing-page .container {
+    max-width: 1400px;
+  }
+}
+
+/* Color utilities for landing page */
+.landing-page .bg-background {
+  background-color: hsl(var(--background));
+}
+
+.landing-page .text-foreground {
+  color: hsl(var(--foreground));
+}
+
+.landing-page .text-muted-foreground {
+  color: hsl(var(--muted-foreground));
+}
+
+.landing-page .bg-card {
+  background-color: hsl(var(--card));
+}
+
+.landing-page .text-card-foreground {
+  color: hsl(var(--card-foreground));
+}
+
+.landing-page .border-white\/5 {
+  border-color: rgba(255, 255, 255, 0.05);
+}
+
+.landing-page .border-white\/10 {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.landing-page .bg-white\/5 {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Override any inherited app styles */
+.landing-page * {
+  box-sizing: border-box;
+}
+
+.landing-page h1,
+.landing-page h2,
+.landing-page h3,
+.landing-page h4,
+.landing-page h5,
+.landing-page h6 {
+  margin: 0;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+.landing-page p {
+  margin: 0;
+}
+
+.landing-page ul,
+.landing-page ol {
+  margin: 0;
+  padding: 0;
+}
+
+.landing-page li {
+  list-style: none;
+}
+
+.landing-page a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.landing-page button {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* Ensure the landing page doesn't inherit app navigation styles */
+.landing-page header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+
+/* Custom scrollbar for landing page */
+.landing-page::-webkit-scrollbar {
+  width: 8px;
+}
+
+.landing-page::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+
+.landing-page::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted));
+  border-radius: 4px;
+}
+
+.landing-page::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground));
+}
+
+/* Animation utilities */
+.landing-page .transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.landing-page .hover\:text-foreground:hover {
+  color: hsl(var(--foreground));
+}
+
+.landing-page .hover\:bg-accent:hover {
+  background-color: hsl(var(--accent));
+}
+
+.landing-page .hover\:text-accent-foreground:hover {
+  color: hsl(var(--accent-foreground));
+}
+
+/* Gradient text utilities */
+.landing-page .bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-stops));
+}
+
+.landing-page .bg-clip-text {
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+.landing-page .text-transparent {
+  color: transparent;
+}
+
+/* Focus styles */
+.landing-page .focus-visible\:outline-none:focus-visible {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+.landing-page .focus-visible\:ring-2:focus-visible {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+
+.landing-page .focus-visible\:ring-ring:focus-visible {
+  --tw-ring-color: hsl(var(--ring));
+}
+
+.landing-page .focus-visible\:ring-offset-2:focus-visible {
+  --tw-ring-offset-width: 2px;
+}
+
+/* Backdrop blur utility */
+.landing-page .backdrop-blur {
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.landing-page .supports-\[backdrop-filter\]\:bg-background\/60 {
+  background-color: hsl(var(--background) / 0.6);
+}
+
+.landing-page .supports-\[backdrop-filter\]\:bg-white\/5 {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Shadow utilities */
+.landing-page .shadow-sm {
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+}
+
+.landing-page .shadow-lg {
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+.landing-page .shadow-xl {
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+.landing-page .shadow-2xl {
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+}
+
+/* Ensure proper text rendering */
+.landing-page {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Responsive text sizing */
+@media (max-width: 768px) {
+  .landing-page .font-display {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .landing-page {
+    --border: 217.2 32.6% 25%;
+    --muted: 217.2 32.6% 25%;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .landing-page .transition-colors {
+    transition: none;
+  }
+  
+  .landing-page {
+    scroll-behavior: auto;
+  }
+}
